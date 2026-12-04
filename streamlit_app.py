@@ -139,7 +139,7 @@ rat_line = alt.Chart(monthly_rats).mark_line(color='powderblue', strokeWidth=2).
     x=alt.X('Month:T', axis=alt.Axis(title=None, format='%Y', tickCount='year')),
     y=alt.Y('Complaints:Q', axis=alt.Axis(title='Rat Complaints to 311')),
     tooltip=[alt.Tooltip('Month:T', format='%B %Y'),
-             alt.Tooltip('Complaints:Q', title='Rat Complains', format=',')]
+             alt.Tooltip('Complaints:Q', title='Rat Complaints', format=',')]
 ).properties(
     width=700, height=300, title='Rat Complaints Made to 311 Over Time', padding={'top': 25}
 )
@@ -182,7 +182,7 @@ with col2:
     st.image('images/hpherald-viz.jpg', width=600)
 
 
-st.write("Visualizations provided by Hyde Park Herald and the City of Chicago Office of Inspector General respectively. Detailed sources can be found below.")
+st.write("Visualizations provided by the City of Chicago Office of Inspector General and Hyde Park Herald respectively. Detailed sources can be found below.")
 
 st.write("""The left map marks the routine rodent baiting (a rodent extermination process) provided by the Bureau of Rodent Control in parks.
 It is clear it is unreasonably concentrated in the northeast of Chicago and limited in coverage, especially considering that Chicago is home
